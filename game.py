@@ -5,7 +5,7 @@ import random
 # game init
 
 window = pygame.display.set_mode((800, 600))
-window.fill((0, 0, 0))
+window.fill((37, 176, 74))
 pygame.display.set_caption("Ivy's Snek Game")
 
 # game set
@@ -72,7 +72,7 @@ while True and game_state == 0:
     if collision_det() == True:
         print("bonk!")
     
-    window.fill((255, 255, 255))
+    window.fill((37, 176, 74))
     
     if game_state == 0:
         pstats['x'] += pstats['vx']
