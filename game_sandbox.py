@@ -76,7 +76,7 @@ while True and game_state == 0:
         objstats1['y'] = 0
         objstats1['x'] = random.randint(0, window.width - 10)
         
-    if collision_det() == True:
+    while collision_det() == True:
         print("bonk!")
     
     window.fill((37, 176, 74))
