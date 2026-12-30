@@ -80,7 +80,7 @@ while True and game_state == 0:
         print("bonk!")
     
     window.fill((37, 176, 74))
-    
+
     if True:
         font1 = pygame.font.SysFont('comicsansms', 25)
         img_a = font1.render('hello world', True, (255, 255, 255))
