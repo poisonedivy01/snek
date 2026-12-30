@@ -7,7 +7,7 @@ import random
 pygame.init()
 window = pygame.display.set_mode((800, 600))
 window.fill((37, 176, 74))
-pygame.display.set_caption("Snek Game")
+pygame.display.set_caption("Ivy's Snek Game (Prototype)")
 grid_size = 20
 captures = -1
 pygame.font.get_fonts()
